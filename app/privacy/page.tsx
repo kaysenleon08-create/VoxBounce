@@ -45,7 +45,7 @@ export default function PrivacyPage() {
       <p>
         If you have any questions regarding this privacy policy or your data, you may contact us at:<br/>
         <strong>Email:</strong> tinaberning42@gmail.com<br/>
-        <strong>Website:</strong> https://www.voxbounce.com
+        <strong>Website:</strong> vox-bounce-taupe.vercel.app
       </p>
 
       <p style={{ fontSize: "0.85rem", color: "#555" }}>
