@@ -44,7 +44,7 @@ export default function PrivacyPage() {
       <h2>7. Contact Information</h2>
       <p>
         If you have any questions regarding this privacy policy or your data, you may contact us at:<br/>
-        <strong>Email:</strong> kaysenleon08@gmail.com<br/>
+        <strong>Email:</strong> tinaberning42@gmail.com<br/>
         <strong>Website:</strong> https://www.voxbounce.com
       </p>
 
